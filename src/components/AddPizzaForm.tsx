@@ -9,7 +9,7 @@ interface AddPizzaFormProps {
 const initState = {
     title: '',
     price: '',
-    img: '',
+    img: `image-${Math.floor(Math.random() * 6) + 1}.jpg`,
 }
 
 const AddPizzaForm: FC<AddPizzaFormProps> = ({addPizza}) => {
@@ -17,7 +17,6 @@ const AddPizzaForm: FC<AddPizzaFormProps> = ({addPizza}) => {
         useState<{title: string, price: string, img: string}>(initState)
 
     const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
-        console.log('handle change >> ', e.target)
         const {name, value} = e.target
         
         setNewPizza({
@@ -60,13 +59,6 @@ const AddPizzaForm: FC<AddPizzaFormProps> = ({addPizza}) => {
                 placeholder='Стоимость'
                 onChange={handleChange}
                 value={newPizza.price}
-            />
-            <input
-                type="text"
-                name='img'
-                placeholder='Изображение'
-                onChange={handleChange}
-                value={newPizza.img}
             />
             <button type='submit'>
                 + Добавить в меню

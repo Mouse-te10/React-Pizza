@@ -3,20 +3,25 @@ import './App.css';
 import AddPizzaForm from './components/AddPizzaForm'
 import Pizza from './models/Pizza'
 import DisplayPizzas from './components/DisplayPizzas';
-
+import demoPizzas from './demoPizzas';
 
 const App: FC = () => {
   const [pizzasList, setPizzasList] = useState<Pizza[]>(() => {
     const saved = localStorage.getItem('pizzasList');
+    
     if (saved) {
       try {
-        return JSON.parse(saved) as Pizza[];
+        const parsed = JSON.parse(saved);
+        // Если в localStorage пустой массив, возвращаем демо-данные
+        return parsed.length > 0 ? parsed : demoPizzas;
       } catch {
-        return [];
+        return demoPizzas;
       }
     }
-    return [];
-  });
+    
+    // Если в localStorage ничего нет (первый вход) — возвращаем демо-данные
+    return demoPizzas;
+  })
 
   useEffect(() => {
     localStorage.setItem('pizzasList', JSON.stringify(pizzasList));
@@ -38,7 +43,7 @@ const App: FC = () => {
   return (
     <div className="App">
       <div className="wrap">
-        <span className='heading'>REACT PIZZA</span>
+        <span className='heading'>online shop of pizzas</span>
         <AddPizzaForm 
         addPizza={addPizza}/>
         <DisplayPizzas

@@ -26,9 +26,9 @@ const EditPizzaForm: FC<EditPizzaFormProps> = ({data, updatePizza, handleToggleE
 
     const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault()
-        const {title, price, img} = editPizza
+        const {title, price} = editPizza
 
-        if(title && price && img) {
+        if(title && price) {
             updatePizza(editPizza)
             handleToggleEdit()
         }

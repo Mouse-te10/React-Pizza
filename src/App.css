@@ -19,6 +19,10 @@
   font-size: 40px;
   margin: 52px 0 32px;
   z-index: 1;
+  background-color: rgb(244, 195, 105);
+  padding-inline: 30px;
+  border-radius: 50vh;
+  box-shadow: 0 12px 24px 0 rgba(0,0,0,0.3);
   text-align: center;
 }
 

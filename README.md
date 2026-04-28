@@ -8,3 +8,6 @@ npm run start
 💻 Технологии: Typescript, Vite, Javascript, HTML, CSS, React, Git, npm.
 
 Только начал писать на typescript.
+
+<img width="947" height="482" alt="image" src="https://github.com/user-attachments/assets/f95b0c4a-e175-4a98-b535-c66667ffac14" />
+

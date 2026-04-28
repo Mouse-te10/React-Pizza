@@ -1,13 +1,14 @@
 {
   "files": {
-    "main.css": "/React-Pizza/static/css/main.fca59414.css",
-    "main.js": "/React-Pizza/static/js/main.3ffd4894.js",
+    "main.css": "/React-Pizza/static/css/main.d89f695d.css",
+    "main.js": "/React-Pizza/static/js/main.bd600dd8.js",
+    "static/media/Background.jpg": "/React-Pizza/static/media/Background.7b34492c114cf55a8156.jpg",
     "index.html": "/React-Pizza/index.html",
-    "main.fca59414.css.map": "/React-Pizza/static/css/main.fca59414.css.map",
-    "main.3ffd4894.js.map": "/React-Pizza/static/js/main.3ffd4894.js.map"
+    "main.d89f695d.css.map": "/React-Pizza/static/css/main.d89f695d.css.map",
+    "main.bd600dd8.js.map": "/React-Pizza/static/js/main.bd600dd8.js.map"
   },
   "entrypoints": [
-    "static/css/main.fca59414.css",
-    "static/js/main.3ffd4894.js"
+    "static/css/main.d89f695d.css",
+    "static/js/main.bd600dd8.js"
   ]
 }
